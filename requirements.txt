@@ -1,0 +1,7 @@
+openai
+ddgs
+duckduckgo-search
+mcp
+httpx
+pydantic
+python-dotenv
